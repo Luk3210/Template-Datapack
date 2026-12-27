@@ -1,6 +1,6 @@
 {
   "pack": {
-    "description": "A datapack template for 1.21.9-26.3",
+    "description": "A datapack template for 26.4.x",
     "min_format": [121, 0],
     "max_format": [129, 0]
  }
